@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trading Platform Design</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./asset/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./asset/image/banner/Logo-1.webp" alt="Tradedxy Logo" class="me-2">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-4 mb-2 mb-lg-0 me-5">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Brokerage Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Market Analysis</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center">
+          <button class="btn  ms-5 me-3 search-btn"><i class="fas fa-search"></i></button>
+
+          <div class="dropdown ms-2 me-4">
+            <button class="btn dropdown-toggle language-dropdown" data-bs-toggle="dropdown">
+              <i class="me-1"></i> English
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Spanish</a></li>
+              <li><a class="dropdown-item" href="#">French</a></li>
+            </ul>
+          </div>
+
+          <a href="#" class="btn btn-primary contact-btn rounded-5 p-3">Contact Us <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section text-white d-flex align-items-center">
+    <div style="margin-left: 20px;margin-bottom: 100px;">
+      <div class="row">
+        <div class="col-lg-10">
+          <p class="h6 text-orange">
+            <i class="fas fa-angle-right me-2"></i> Accurate Signals for Steady Trading Success
+          </p>
+          <h1 class="display-2 fw-semibold mb-4">Follow Leaders, Succeed in Trading</h1>
+
+          <div class="d-flex align-items-center mb-4">
+            <div class="me-4">
+                <div>
+                    <p class="fivemillion">5M+ Active Members</p>
+                </div>
+
+                <div class="">
+                    <img src="./asset/image/banner/Avatar.webp" alt="Avatar" class="avatar">
+                </div>
+            </div>
+            <br>
+            <div>
+                <p class="hero-description-text">
+                    Learn from industry-leading traders and gain valuable insights to elevate your trading skills.
+                    With expert guidance and proven strategies.
+                </p>
+            </div>
+          </div>
+
+          <div class="d-flex button-group mt-5">
+            <a href="#" class="btn cta-btn-1 me-3 rounded-5">Start Tracking Transactions</a>
+            <a href="#" class="btn cta-btn-2 rounded-5">Explore Reviews</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="card-feature-section my-4 bg-light">
+        <div class=" card-feature container-xxl">
+            <div id="featureCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                
+                <div class="carousel-inner">
+                    
+                    <div class="carousel-item active">
+                        <div class="row g-4 justify-content-center">
+                            
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-1.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Market Analysis</h5>
+                                </div>
+                            </div>
+                            
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-2.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Live Data Feeds</h5>
+                                </div>
+                            </div>
+                            
+                            <div class="col-3 d-flex d-none d-md-block">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-3.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Secure Wallet</h5>
+                                </div>
+                            </div>
+
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-5.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Educational Hub</h5>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4 justify-content-center">
+                            
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/image-63.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Market Analysis</h5>
+                                </div>
+                            </div>
+                            
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-5.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Live Data Feeds</h5>
+                                </div>
+                            </div>
+                            
+                            <div class="col-3 d-flex d-none d-md-block">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-3.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Secure Wallet</h5>
+                                </div>
+                            </div>
+
+                            <div class="col-3 d-flex">
+                                <div class="feature-card text-center p-3 p-md-4 rounded-3 w-100">
+                                    <div class="icon-wrapper mb-3">
+                                        <img src="./asset/image/swiper/download-2.webp" alt="">
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-0">Educational ub</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#featureCarousel" data-bs-slide="prev">
+                    <span class="me" aria-hidden="true"><i class="fas fa-arrow-left"></i></span>
+                </button>
+                
+                <button class="carousel-control-next" type="button" data-bs-target="#featureCarousel" data-bs-slide="next">
+                    <span class="ms" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+    <div class="container mb-5">
+      <h3 class="text-center text-primary texth3"> <i class="bi bi-chevron-right"></i> Broker Reviews</h3>
+      <h1 class="text-center texth1">Trusted and Secure Trading</h1>
+      <p class="text-center textsizee">Find the best brokers carefully compared & reviewed for your trading needs. Trade confidently with secure platforms.</p>
+    </div>
+    <section class="review-section py-4">
+      <div class="container-fluid scalex">
+          <div class="row review-card-container position-relative bg-white rounded shadow-sm p-4">
+
+              <div class="trending-tag">
+                  <span>TRENDING</span>
+              </div>
+
+              <div class="col-auto d-flex align-items-start">
+                  <span class="index-badge rounded-0 bgorange text-white px-2 py-1 font-weight-bold">01</span>
+              </div>
+
+              <div class="col-md-4 d-flex align-items-center">
+                  <div class="me-3">
+                      <img src="./asset/image/T-S card/image-2.webp" alt="Binance Logo" class="company-logo">
+                  </div>
+                  <div> 
+                      <h2 class="company-name mb-1 text-center">RoboForex </h2>
+                      <p class="company-description text-muted text-center">25K+ Reviews Binance There are many variations of passages of Lorem Ipsum available, but the...</p>
+                  </div>
+              </div>
+
+              <div class="col-md-3 d-flex align-items-center justify-content-center">
+                  <div class="review-box p-3 border rounded text-center">
+                      <p class="mb-1 text-muted">54k+ Customer Reviews</p>
+                      <div class="d-flex justify-content-center align-items-center star-rating">
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-light">&#9733;</span>
+                          <span class="star text-light">&#9733;</span>
+                          <strong class="ms-2">3</strong>
+                      </div>
+                  </div>
+              </div>
+
+              <div class="col-md-4 feature-list d-flex align-items-center position-relative">
+                  <ul class="list-unstyled mb-0">
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Certified pre-approval Process</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Online Application Available 24/7</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Find a Quote Easily</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> 100% Online Refinance</li>
+                  </ul>
+                  <div class="terms-link position-absolute top-0 end-0 text-end">
+                      <small><a href="#" class="text-decoration-none text-muted">Terms & Conditions Apply</a></small>
+                      <p class="mb-0"><a href="#" class="text-decoration-none broker-reviews-link">Broker Reviews <i class="bi bi-box-arrow-up-right"></i></a></p>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="container-fluid scalex">
+          <div class="row review-card-container position-relative bg-white rounded shadow-sm p-4">
+
+              <div class="trending-tag">
+                  <span>TRENDING</span>
+              </div>
+
+              <div class="col-auto d-flex align-items-start">
+                  <span class="index-badge rounded-0 bgorange text-white px-2 py-1 font-weight-bold">02</span>
+              </div>
+
+              <div class="col-md-4 d-flex align-items-center">
+                  <div class="me-3">
+                      <img src="./asset/image/T-S card/image-3.webp" alt="Binance Logo" class="company-logo">
+                  </div>
+                  <div>
+                      <h2 class="company-name mb-1 text-center">Pepperstone</h2>
+                      <p class="company-description text-muted text-center">25K+ Reviews Binance There are many variations of passages of Lorem Ipsum available, but the...</p>
+                  </div>
+              </div>
+
+              <div class="col-md-3 d-flex align-items-center justify-content-center">
+                  <div class="review-box p-3 border rounded text-center">
+                      <p class="mb-1 text-muted">44k+ Customer Reviews</p>
+                      <div class="d-flex justify-content-center align-items-center star-rating">
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-light">&#9733;</span>
+                          <strong class="ms-2">4</strong>
+                      </div>
+                  </div>
+              </div>
+
+              <div class="col-md-4 feature-list d-flex align-items-center position-relative">
+                  <ul class="list-unstyled mb-0">
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Certified pre-approval Process</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Online Application Available 24/7</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Find a Quote Easily</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> 100% Online Refinance</li>
+                  </ul>
+                  <div class="terms-link position-absolute top-0 end-0 text-end">
+                      <small><a href="#" class="text-decoration-none text-muted">Terms & Conditions Apply</a></small>
+                      <p class="mb-0"><a href="#" class="text-decoration-none broker-reviews-link">Broker Reviews <i class="bi bi-box-arrow-up-right"></i></a></p>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="container-fluid scalex">
+          <div class="row review-card-container position-relative bg-white rounded shadow-sm p-4">
+
+              <div class="trending-tag">
+                  <span>TRENDING</span>
+              </div>
+
+              <div class="col-auto d-flex align-items-start">
+                  <span class="index-badge rounded-0 bgorange text-white px-2 py-1 font-weight-bold">03</span>
+              </div>
+
+              <div class="col-md-4 d-flex align-items-center">
+                  <div class="me-3">
+                      <img src="./asset/image/T-S card/image-4.webp" alt="Binance Logo" class="company-logo">
+                  </div>
+                  <div>
+                      <h2 class="company-name mb-1 text-center">Binance</h2>
+                      <p class="company-description text-center text-muted">25K+ Reviews Binance There are many variations of passages of Lorem Ipsum available, but the...</p>
+                  </div>
+              </div>
+
+              <div class="col-md-3 d-flex align-items-center justify-content-center">
+                  <div class="review-box p-3 border rounded text-center">
+                      <p class="mb-1 text-muted">30k+ Customer Reviews</p>
+                      <div class="d-flex justify-content-center align-items-center star-rating">
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <strong class="ms-2">5</strong>
+                      </div>
+                  </div>
+              </div>
+
+              <div class="col-md-4 feature-list d-flex align-items-center position-relative">
+                  <ul class="list-unstyled mb-0">
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Certified pre-approval Process</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Online Application Available 24/7</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Find a Quote Easily</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> 100% Online Refinance</li>
+                  </ul>
+                  <div class="terms-link position-absolute top-0 end-0 text-end">
+                      <small><a href="#" class="text-decoration-none text-muted">Terms & Conditions Apply</a></small>
+                      <p class="mb-0"><a href="#" class="text-decoration-none broker-reviews-link">Broker Reviews <i class="bi bi-box-arrow-up-right"></i></a></p>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="container-fluid scalex">
+          <div class="row review-card-container position-relative bg-white rounded shadow-sm p-4">
+
+              <div class="trending-tag">
+                  <span>TRENDING</span>
+              </div>
+
+              <div class="col-auto d-flex align-items-start">
+                  <span class="index-badge rounded-0 bgorange text-white px-2 py-1 font-weight-bold">04</span>
+              </div>
+
+              <div class="col-md-4 d-flex align-items-center">
+                  <div class="me-3">
+                      <img src="./asset/image/T-S card/image-5.webp" alt="Binance Logo" class="company-logo">
+                  </div>
+                  <div>
+                      <h2 class="company-name mb-1 text-center">Bitstamp </h2>
+                      <p class="company-description text-center text-muted">25K+ Reviews Binance There are many variations of passages of Lorem Ipsum available, but the...</p>
+                  </div>
+              </div>
+
+              <div class="col-md-3 d-flex align-items-center justify-content-center">
+                  <div class="review-box p-3 border rounded text-center">
+                      <p class="mb-1 text-muted">70k+ Customer Reviews</p>
+                      <div class="d-flex justify-content-center align-items-center star-rating">
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <span class="star text-warning">&#9733;</span>
+                          <strong class="ms-2">5</strong>
+                      </div>
+                  </div>
+              </div>
+
+              <div class="col-md-4 feature-list d-flex align-items-center position-relative">
+                  <ul class="list-unstyled mb-0">
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Certified pre-approval Process</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Online Application Available 24/7</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> Find a Quote Easily</li>
+                      <li class="mb-1"><i class="bi bi-check-circle-fill text-primary me-2"></i> 100% Online Refinance</li>
+                  </ul>
+                  <div class="terms-link position-absolute top-0 end-0 text-end">
+                      <small><a href="#" class="text-decoration-none text-muted">Terms & Conditions Apply</a></small>
+                      <p class="mb-0"><a href="#" class="text-decoration-none broker-reviews-link">Broker Reviews <i class="bi bi-box-arrow-up-right"></i></a></p>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <button class="bluebtn">see All Review</button>
+    </section>
+    <div class="container-fluid position-relative">
+      <img class="vidthumb" src="./asset/image/vid-thum/vid thumbnail.webp" alt="">
+      <div class="whitecont">
+        <i class="fa-solid fa-circle-play"></i>
+        <p>Watch More </p>
+        <h4>Step-by-Step Trade Training Video Series</h4>
+        <button>Watch All Videos</button>
+      </div>
+    </div>
+    <div class="container my-5 custom-section">
+      <div class="row align-items-center">
+
+          <div class="col-lg-6 position-relative mb-lg-0">
+              <div class="image-container-main">
+                  <img src="asset/image/T-P img/Image-3-1.webp" alt="Experienced Trader" class="img-fluid rounded-lg shadow-lg">
+              </div>
+              <div class="image-container-overlay">
+                  <img src="asset/image/T-P img/Image-4-1.webp" alt="Trader with Tablet" class="img-fluid rounded-lg shadow-xl">
+              </div>
+              <div class="experience-badge bg-orange text-white rounded-circle shadow-lg text-center">
+                  <span class="d-block font-weight-bold">10+</span>
+                  <span class="d-block">Years of Experience</span>
+              </div>
+          </div>
+
+          <div class="col-lg-6 custom-content-right">
+              <h6 class="text-primary font-weight-bold"><i class="bi bi-chevron-right"></i> About Us</h6>
+              <h2 class="display-6 font-weight-bolder">The Platform of Choice for 66K+ Global Traders</h2>
+
+              <p class="text-secondary">
+                  We’re committed to providing a secure and transparent trading environment, empowering traders to connect, learn, and succeed.
+              </p>
+
+              <div class="row mb-5">
+                  <div class="col-6 text-center">
+                      <div class="progress-circle p80 text-primary mx-auto mb-2"><span>80%</span></div>
+                      <p class="font-weight-bold">Total Trader Satisfaction</p>
+                  </div>
+                  <div class="col-6 text-center">
+                      <div class="progress-circle p65 text-blue mx-auto mb-2"><span>65%</span></div>
+                      <p class="font-weight-bold">Trade Reviews Comparison</p>
+                  </div>
+              </div>
+
+              <div class="row features-list mb-5">
+                  <div class="col-sm-6">
+                      <p><i class="bi bi-check-circle-fill text-orange mr-2"></i> Excellent customer service</p>
+                      <p><i class="bi bi-check-circle-fill text-orange mr-2"></i> Top technical analysis</p>
+                  </div>
+                  <div class="col-sm-6">
+                      <p><i class="bi bi-check-circle-fill text-orange mr-2"></i> First-class professional skills</p>
+                      <p><i class="bi bi-check-circle-fill text-orange mr-2"></i> Trading signal tracking</p>
+                  </div>
+              </div>
+
+              <div class="d-flex align-items-center">
+                  <button class="btn btn-primary btn-lg custom-btn mr-4 rounded-5">Read More <i class="bi bi-arrow-right"></i></button>
+
+                  <div class="support-info d-flex align-items-center ms-5">
+                      <span class="support-icon bg-orange text-white rounded-circle mr-2"><i class="bi bi-telephone-fill"></i></span>
+                      <div>
+                          <small class="d-block text-secondary">Support us</small>
+                          <h6 class="d-block text-secondary">(704) 555-0127</h6>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+    </div>
+    <section class="how-it-works-section py-5 my-5">
+      <div class="container">
+          <div class="text-center mb-5">
+              <h4 class="text-primary fw-bold mb-2"> <i class="bi bi-chevron-right"></i> Step-by-Step Process</h4>
+              <h2 class="display-7 fw-bolder mb-3">How It's Works</h2>
+              <p class="text-muted steppara">The goal is to provide a clear and concise overview of how your platform works and guide users through the loan application journey.</p>
+          </div>
+
+          <div class="row text-center">
+              <div class="col-lg-4 mb-4">
+                  <div class="step-card">
+                      <div class="step-icon-wrapper mx-auto position-relative mb-4">
+                          <span class="step-number">1</span>
+                          <div class="step-icon">
+                              <i class="bi bi-person-plus-fill"></i>
+                          </div>
+                      </div>
+                      <h4 class="fw-bold mb-3 text-uppercase">Create an Account</h4>
+                      <p class="text-muted">
+                          Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                      </p>
+                  </div>
+              </div>
+
+              <div class="col-lg-4 mb-4">
+                  <div class="step-card">
+                      <div class="step-icon-wrapper mx-auto position-relative mb-4">
+                          <span class="step-number">2</span>
+                          <div class="step-icon">
+                              <i class="bi bi-gear-fill"></i> 
+                          </div>
+                      </div>
+                      <h4 class="fw-bold mb-3 text-uppercase">Select Fund Account</h4>
+                      <p class="text-muted">
+                          Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                      </p>
+                  </div>
+              </div>
+
+              <div class="col-lg-4 mb-4">
+                  <div class="step-card">
+                      <div class="step-icon-wrapper mx-auto position-relative mb-4">
+                          <span class="step-number">3</span>
+                          <div class="step-icon">
+                              <i class="bi bi-bag-check-fill"></i>
+                          </div>
+                      </div>
+                      <h4 class="fw-bold mb-3 text-uppercase">Profit Sharing</h4>
+                      <p class="text-muted">
+                          Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+                      </p>
+                  </div>
+              </div>
+          </div>
+
+          <div class="row mt-5">
+              <div class="col-lg-8 mx-auto">
+                  <div class="action-box p-4 rounded-3 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                      <div class="d-flex align-items-center mb-3 mb-sm-0 text-center text-sm-start">
+                          <i class="bi bi-lightbulb-fill me-3 fs-4"></i> 
+                          <p class="mb-0 fs-10 fw-medium">Don't have an account? You can create account now.</p>
+                      </div>
+                      <a href="#" class="btn btn-primary rounded-5">Create Account</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  <section class="why-choose-us-section py-5">
+      <div class="container-xxl">
+          <div class="row align-items-center">
+              
+              <div class="col-lg-6 mb-5 mb-lg-0">
+                  <div class="content-wrapper pe-lg-5">
+                      
+                      <p class="text-primary fw-bold text-uppercase mb-2 d-flex align-items-center">
+                          Why Choose Us
+                      </p>
+                      <h2 class="display-5 fw-bold mb-4">Profit and Trust: The Trader's Platform</h2>
+                      <p class="text-secondary mb-5">
+                          We are dedicated to empowering traders with a platform built for success. With a strong focus on profitability, reliability, and advanced trading tools.
+                      </p>
+
+                      <div class="feature-list mb-5">
+                          
+                          <div class="feature-item d-flex mb-4">
+                              <div class="feature-icon flex-shrink-0 me-3">
+                                  <i class="bi bi-graph-up"></i>
+                              </div>
+                              <div>
+                                  <h5 class="fw-bold mb-1">Trade Reviews Compare</h5>
+                                  <p class="text-secondary mb-0">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                              </div>
+                          </div>
+
+                          <div class="feature-item d-flex">
+                              <div class="feature-icon flex-shrink-0 me-3">
+                                  <i class="bi bi-book"></i>
+                              </div>
+                              <div>
+                                  <h5 class="fw-bold mb-1">Educational Resources</h5>
+                                  <p class="text-secondary mb-0">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <a href="#" class="btn btn-primary-custom btn-lg rounded-5">
+                          Read More 
+                          <i class="bi bi-arrow-right"></i>
+                      </a>
+                  </div>
+              </div>
+
+              <div class="col-lg-6">
+                  <div class="image-collage-wrapper position-relative mx-auto">
+                      <div class="main-image">
+                          <img src="asset/image/P-T img/Image-5-2.webp" class="img-fluid main-img-styled" alt="Main Trader">
+                      </div>
+                      
+                      <div class="overlay-image overlay-bottom-left">
+                          <img src="asset/image/P-T img/Image-6.webp" class="img-fluid overlay-img-styled" alt="Trader with Glasses">
+                      </div>
+                      
+                      <div class="overlay-image overlay-top-right">
+                          <img src="asset/image/P-T img/Image-8.webp" class="img-fluid overlay-img-circle" alt="Trader 2">
+                      </div>
+
+                      <div class="overlay-image overlay-bottom-right">
+                          <img src="asset/image/P-T img/Image-7.webp" class="img-fluid overlay-img-circle" alt="Trader 3">
+                      </div>
+                  </div>
+              </div>
+
+          </div>
+      </div>
+  </section>
+  <section class="download-app-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-6 mb-5 mb-lg-0">
+                <div class="app-visuals-wrapper position-relative mx-auto">
+                    <img src="asset/image/mobile cover/m-c.webp" alt="">
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="content-wrapper ps-lg-5">
+                    
+                    <h5 class="text-primary fw-semibold mb-4 d-flex align-items-center">
+                        <i class="bi bi-arrow-right me-2 fs-5"></i>
+                        Download Our Apps
+                    </h5>
+                    <h3 class="display-7 fw-semibold mb-4">Download Our Forex Trading Apps for Seamless Experience</h3>
+                    <p class="text-secondary mb-4 exppara">
+                        Experience the power of trading on the go with our user-friendly forex trading apps. Stay updated with real-time signals, execute trades seamlessly, and access expert insights anytime, anywhere. Download now and take your trading journey to the next level
+                    </p>
+
+                    <ul class="feature-list list-unstyled mb-5">
+                        <li class="d-flex align-items-start mb-2">
+                            <i class="bi bi-check-circle-fill me-2 mt-1 blueicons"></i>
+                            Broker Regulation and Market Reputation
+                        </li>
+                        <li class="d-flex align-items-start mb-2">
+                            <i class="bi bi-check-circle-fill me-2 mt-1 blueicons"></i>
+                            Spread Fees and Slippage Frequency
+                        </li>
+                        <li class="d-flex align-items-start mb-2">
+                            <i class="bi bi-check-circle-fill me-2 mt-1 blueicons"></i>
+                            Commissions for RAW/ECN accounts
+                        </li>
+                        <li class="d-flex align-items-start mb-2">
+                            <i class="bi bi-check-circle-fill me-2 mt-1 blueicons"></i>
+                            Trading Conditions Tools/Market Range
+                        </li>
+                    </ul>
+
+                    <div class="download-buttons d-flex flex-wrap">
+                        <a href="#" class="btn-download btn-google-play me-3 mb-3">
+                            <i class="bi bi-google-play"></i>
+                            <div>
+                                <small>GET IT ON</small>
+                                <span>Google Play</span>
+                            </div>
+                        </a>
+                        <a href="#" class="btn-download btn-app-store mb-3">
+                            <i class="bi bi-apple"></i>
+                            <div>
+                                <small>Download on the</small>
+                                <span>App Store</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  </section>
+  <section class="testimonial-section position-relative py-5 my-5">
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            
+            <img src="asset/image/eight img/Image-10.webp" class="img-fluid rounded-circle  floating-avatar avatar-static-1" alt="Testimonial Avatar">
+
+            <img src="asset/image/eight img/Image-10.webp" class="img-fluid rounded-circle  floating-avatar avatar-static-5" alt="Testimonial Avatar">
+            
+            <img src="asset/image/eight img/Image-15.webp" class="img-fluid rounded-circle floating-avatar avatar-static-2" alt="Testimonial Avatar">
+            
+            <img src="asset/image/eight img/Image-14.webp" class="img-fluid rounded-circle floating-avatar avatar-static-3" alt="Testimonial Avatar">
+
+            <img src="asset/image/eight img/Image-14.webp" class="img-fluid rounded-circle floating-avatar avatar-static-6" alt="Testimonial Avatar">
+            
+            <img src="asset/image/eight img/Image-12.webp" class="img-fluid rounded-circle floating-avatar avatar-static-4" alt="Testimonial Avatar">
+
+
+            <div class="col-12 col-xl-8">
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="10000">
+
+                    <div class="carousel-inner custom-carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-12 col-lg-8 testimonial-content-col">
+                                    
+                                    <div class="quote-icon">&#x275E;</div>
+
+                                    <div class="mb-4">
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-half">&#9733;</span>
+                                        <span class="star-empty">&#9733;</span>
+                                    </div>
+
+                                    <p class="testimonial-text - mx-auto">
+                                        "TRADEXY has completely transformed the way I trade. The real-time signals are incredibly accurate, and I’ve seen a noticeable increase in my profits. Highly recommended!"
+                                    </p>
+
+                                    <div class="d-flex align-items-center smllicon mt-4">
+                                        <img src="asset/image/eight img/Image-1.webp" class="img-fluid  avatar-author me-3" alt="Kende Attila Avatar">
+                                        <div>
+                                            <h5 class="mb-0 fw-bold">Kende Attila</h5>
+                                            <p class="text-muted small">President of Sales</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-12 col-lg-8 testimonial-content-col">
+                                    
+                                    <div class="quote-icon">&#x275E;</div>
+
+                                    <div class="mb-4">
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-filled">&#9733;</span>
+                                        <span class="star-half">&#9733;</span>
+                                    </div>
+
+                                    <p class="testimonial-text px-lg-5 mx-auto">
+                                        "As a beginner, TRADEXY’s tutorials and tools were a game changer. I’ve gained confidence and consistency in my trading journey. It’s like having an expert guiding you every step of the way!"
+                                    </p>
+
+                                    <div class="d-flex align-items-center smllicon mt-4">
+                                        <img src="asset/image/eight img/Image.webp" class="img-fluid avatar-author me-3" alt="Second Author Avatar">
+                                        <div>
+                                            <h5 class="mb-0 fw-bold">Balogh Imre</h5>
+                                            <p class="text-muted small">Account Executive</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon custom-control-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon custom-control-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="container mb-5">
+    <h3 class="text-center text-primary texth3"> <i class="bi bi-chevron-right"></i> Frequently Asked Questions</h3>
+    <h1 class="text-center texth1">Get Answers to Common Questions</h1>
+    <p class="text-center textsizee">We’ve compiled a list of frequently asked questions to provide you with quick and helpful answers. If you have a question that is not addressed below…</p>
+</div>
+<section class="forex-section py-5">
+<div class="container">
+    <div class="row align-items-center justify-content-center">
+    <div class="col-lg-6 col-md-10 text-center mb-5 mb-lg-0">
+        <div class="image-container mx-auto position-relative">
+        <div class="main-image-circle">
+            <img src="asset/image/f-q-a img/Image-16.webp" alt="Forex Main" class="img-fluid main-img">
+        </div>
+        <div class="small-image-circle">
+            <img src="asset/image/f-q-a img/Image-17.webp" alt="Forex Small" class="img-fluid small-img">
+        </div>
+        <div class="paper-airplane-line"><span>✈️</span></div>
+        </div>
+    </div>
+    <div class="col-lg-6 col-md-10">
+        <div class="accordion shadow-sm" id="forexAccordion">
+
+        <div class="accordion-item active-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                What Is Forex Trading?
+            </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#forexAccordion">
+            <div class="accordion-body">
+                Forex trading involves exchanging one currency for another to profit from value differences in global markets.
+            </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                How Do I Start Trading Forex?
+            </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#forexAccordion">
+            <div class="accordion-body">
+                To start, create an account with a reliable broker, study market basics, and practice using demo accounts before real trading.
+            </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                What Is A Forex Broker?
+            </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#forexAccordion">
+            <div class="accordion-body">
+                A Forex broker is a platform that connects traders to the global currency exchange network for buying and selling currencies.
+            </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                What Are Forex Signals?
+            </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#forexAccordion">
+            <div class="accordion-body">
+                Forex signals are trade ideas or alerts generated by experts or algorithms indicating potential entry and exit points.
+            </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive">
+                How Can I Profit From Forex Trading?
+            </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#forexAccordion">
+            <div class="accordion-body">
+                Profiting requires discipline, strategy, and risk management — focusing on trends, charts, and real-time market movements.
+            </div>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+    </div>
+</div>
+</section>
+<footer class="site-footer">
+  <div class="container-fluid py-5">
+    <div class="row align-items-center mb-5 pb-4 border-bottom newsletter-section">
+      <div class="col-lg-6">
+        <h3 class="footer-heading text-white">Subscribe to our newsletter for the latest updates</h3>
+      </div>
+      <div class="col-lg-6 mt-3 mt-lg-0">
+        <form class="newsletter-form">
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Email Address" aria-label="Email Address">
+            <button class="btn btn-primary send-btn" type="submit">
+              <i class="bi bi-send-fill"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="row text-white mb-5">
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h5 class="footer-title">Contact</h5>
+        <ul class="list-unstyled contact-list">
+          <li><i class="bi bi-telephone"></i> (316) 555-0116</li>
+          <li><i class="bi bi-envelope"></i> info@example.com</li>
+          <li><i class="bi bi-geo-alt"></i> 31 Brandy Way, Sutton,SM2 6SE</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h5 class="footer-title">Quick Link</h5>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Brokerage Reviews</a></li>
+          <li><a href="#">Market Analysis</a></li>
+          <li><a href="#">Education</a></li>
+          <li><a href="#">Serve</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h5 class="footer-title">More Link</h5>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Video Tutorial</a></li>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">404 Pages</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-5 col-md-6 mb-4 tradexy-info">
+        <div class="logo-text-wrapper mb-3 d-flex align-items-center">
+          <img src="asset/image/banner/Logo-1.webp" alt="TRADEXY Logo" class="me-2" width="120">
+        </div>
+        <p class="tradexy-description">
+          TRADEXY is a comprehensive platform designed to empower traders at every level. TRADEXY provides the tools, insights.
+        </p>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-pinterest"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom-bar py-3">
+    <div class="container-fluid d-flex py-3 justify-content-around align-items-center flex-column flex-md-row">
+        <p>Copyright ©2025 TRADEXY.</p>
+        <p>Designed and Developed By <i><b class="text-warning" >S E K U L</b></p>
+        <p>Training and Mentorship by <i>Atozerv India Pvt Ltd</p>
+    </div>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
